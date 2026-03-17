@@ -8,10 +8,10 @@ A shell script that automatically scans log files, identifies critical issues (e
 ```
 bash-log-analysis/
 ├── logs/
-│   ├── application.log       # App-level events (login, payments, jobs)
-│   └── system.log            # OS-level events (kernel, disk, memory)
-├── bash_script.sh            # Main log analysis script
-└── log_analysis_report.txt   # Auto-generated output report
+│   ├── application.log         # App-level events (login, payments, jobs)
+│   └── system.log              # OS-level events (kernel, disk, memory)
+│   └── bash_script.sh          # Main log analysis script
+│   └── log_analysis_report.txt # Auto-generated output report
 ```
 
 ---
